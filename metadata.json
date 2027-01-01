@@ -1,0 +1,6 @@
+{
+  "name": "Shardbound Hero",
+  "description": "A 2D fantasy action-adventure RPG featuring open-world exploration across nine regions, dungeons, crafting, inventory management, hero rescues, branching stories, and persistent multi-slot saves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
