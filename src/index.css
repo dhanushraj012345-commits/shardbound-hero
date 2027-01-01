@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --ink-deep: #0e1418;
+    --ink-panel: #161f25;
+    --ink-elevated: #1e2a32;
+    --ink-border: rgba(212, 162, 76, 0.24);
+    --ink-border-subtle: rgba(243, 237, 224, 0.11);
+    --gold: #d4a24c;
+    --gold-bright: #f2c977;
+    --shard: #38bdf8;
+    --shard-soft: #7dd3fc;
+    --vital: #d94a4a;
+    --emerald: #34d399;
+    --ivory: #f3ede0;
+    --ivory-muted: #b6b0a2;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--ink-deep);
+    color: var(--ivory);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+    user-select: none;
+    touch-action: manipulation;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-text-shadow {
+  text-shadow: 0 1px 3px rgba(6, 10, 14, 0.95), 0 0 1px rgba(6, 10, 14, 0.9);
+}
+
+/* Custom slim parchment-slate scrollbars for journal panes */
+.journal-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.journal-scroll::-webkit-scrollbar-track {
+  background: rgba(14, 20, 24, 0.55);
+}
+
+.journal-scroll::-webkit-scrollbar-thumb {
+  background: rgba(212, 162, 76, 0.35);
+  border-radius: 3px;
+}
+
+.journal-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 162, 76, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
